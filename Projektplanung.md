@@ -1,11 +1,11 @@
 Welcome to the DartsDrill wiki!
 
-# 1. Projektplanung
+## 1. Organisation
 
-# 2. Konzeption
+## 2. Konzeption
 
-# 3. Design
+## 3. Design
 
-# 4. Implementation
+## 4. Implementation
 
-# 5. Veröffentlichung
+## 5. Veröffentlichung
