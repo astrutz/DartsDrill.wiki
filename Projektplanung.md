@@ -1,6 +1,8 @@
 Welcome to the DartsDrill wiki!
 
 ## 1. Organisation
+* Beschreibung Homepage Wiki
+* Beschreibung Liberapay
 
 ## 2. Konzeption
 
