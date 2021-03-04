@@ -1,4 +1,12 @@
+# 1. Organisation
 1. [Projektplanung](Projektplanung)
-1. was
-    1. was
-1. ass
+
+# 2. Konzept
+
+# 3. Design
+
+# 4. Implementation
+
+# 5. Veröffentlichung
+
+
