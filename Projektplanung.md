@@ -1,10 +1,10 @@
 Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP gedreht. Die Veröffentlichung folgt nach Abschluss aller Schleifen.
 
 ## 1. Organisation
-- [X] [Idee festlegen](#1)
+- [X] [Idee festlegen](/astrutz/DartsDrill/issues/1)
 - [X] [Repository aufsetzen]()
 - [X] [Projekt planen]()
-- [ ] [Wiki strukturieren]()
+- [X] [Wiki strukturieren]()
 - [ ] [Beschreibung Wiki Homepage]()
 - [ ] [Beschreibung Liberapay]()
 - [ ] [Readme anlegen]()
