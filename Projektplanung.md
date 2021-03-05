@@ -25,14 +25,14 @@ Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP ge
 
 ## 3. Design
 ### 3.1 Erster Zyklus
-- [ ] [Designtool aufsetzen]()
-- [ ] [Grundset an Elementen sichten und sammeln]()
-- [ ] [Farbschema und Schriftart festlegen]()
-- [ ] [App-Icon designen]()
-- [ ] [Hauptmenü designen]()
+- [ ] [Designtool aufsetzen](/astrutz/DartsDrill/issues/13)
+- [ ] [Grundset an Elementen sichten und sammeln](/astrutz/DartsDrill/issues/14)
+- [ ] [Farbschema und Schriftart festlegen](/astrutz/DartsDrill/issues/14)
+- [ ] [App-Icon designen](/astrutz/DartsDrill/issues/15)
+- [ ] [Hauptmenü designen](/astrutz/DartsDrill/issues/16)
 
 ### 3.2 Zweiter Zyklus
-- [ ] [Einstellungsseite designen]()
+- [ ] View xyz
 - [ ] View xyz
 - [ ] View xyz
 
@@ -43,10 +43,9 @@ Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP ge
 
 ## 4. Implementation
 ### 4.1 Erster Zyklus
-- [ ] [Projektstruktur aufsetzen]()
-- [ ] [Hello World schreiben]()
-- [ ] [Deployment aufsetzen]()
-- [ ] Feature 1
+- [ ] [Projektstruktur aufsetzen](/astrutz/DartsDrill/issues/17)
+- [ ] [Deployment aufsetzen](/astrutz/DartsDrill/issues/18)
+- [ ] Feature xyz
 - [ ] Feature xyz
 - [ ] [Changelog und Versionsnummer festlegen]()
 - [ ] [Deployte Anwendung in Readme/Wiki/Liberapay verlinken]()
@@ -66,7 +65,7 @@ Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP ge
 - [ ] [Deployte Anwendung in Readme/Wiki/Liberapay verlinken]()
 
 ## 5. Veröffentlichung
-- [ ] [Veröffentlichungskanäle festlegen]()
-- [ ] [Accounts anlegen]()
-- [ ] [Beschreibungstexte schreiben]()
-- [ ] [App veröffentlichen]()
+- [ ] [Veröffentlichungskanäle festlegen](/astrutz/DartsDrill/issues/19)
+- [ ] [Accounts anlegen](/astrutz/DartsDrill/issues/19)
+- [ ] [Beschreibungstexte schreiben](/astrutz/DartsDrill/issues/20)
+- [ ] [App veröffentlichen](/astrutz/DartsDrill/issues/20)
