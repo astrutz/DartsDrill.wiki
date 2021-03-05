@@ -1,7 +1,7 @@
 Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP gedreht.
 
 ## 1. Organisation
-- [ ] Festlegung Idee
+- [X] Festlegung Idee
 - [ ] Aufsetzen Repository
 - [ ] Projektplanung
 - [ ] Strukturierung Wiki
