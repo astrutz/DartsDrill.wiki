@@ -1,8 +1,12 @@
-Welcome to the DartsDrill wiki!
+Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP gedreht.
 
 ## 1. Organisation
-* Beschreibung Homepage Wiki
-* Beschreibung Liberapay
+- [ ] Festlegung Idee
+- [ ] Aufsetzen Repository
+- [ ] Projektplanung
+- [ ] Strukturierung Wiki
+- [ ] Beschreibung Wiki Homepage
+- [ ] Beschreibung Liberapay
 
 ## 2. Konzeption
 
