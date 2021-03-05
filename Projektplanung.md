@@ -3,7 +3,7 @@ Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP ge
 ## 1. Organisation
 - [X] Idee festlegen
 - [X] Repository aufsetzen
-- [ ] Projekt planen
+- [X] Projekt planen
 - [ ] Wiki strukturieren
 - [ ] Beschreibung Wiki Homepage
 - [ ] Beschreibung Liberapay
