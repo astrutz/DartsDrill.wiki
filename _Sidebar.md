@@ -1,5 +1,5 @@
 ### 1. Organisation
-[1.1 Projektplanung](Projektplanung)
+[Projektplanung](Projektplanung)
 
 ### 2. Konzept
 
