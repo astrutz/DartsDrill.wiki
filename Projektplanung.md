@@ -5,9 +5,9 @@ Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP ge
 - [X] [Repository aufsetzen](/astrutz/DartsDrill/issues/2)
 - [X] [Projekt planen](/astrutz/DartsDrill/issues/3)
 - [X] [Wiki strukturieren](/astrutz/DartsDrill/issues/4)
-- [ ] [Beschreibung Wiki Homepage](/astrutz/DartsDrill/issues/5)
+- [X] [Beschreibung Wiki Homepage](/astrutz/DartsDrill/issues/5)
 - [ ] [Beschreibung Liberapay](/astrutz/DartsDrill/issues/5)
-- [ ] [Readme anlegen](/astrutz/DartsDrill/issues/5)
+- [X] [Readme anlegen](/astrutz/DartsDrill/issues/5)
 
 ## 2. Konzeption
 - [ ] [Ziele und Plattformen festlegen](/astrutz/DartsDrill/issues/6)
