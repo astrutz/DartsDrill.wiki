@@ -2,15 +2,15 @@
 [Projektplanung](Projektplanung)
 
 ## 2. Konzept
-[Ziele und Plattformen](Ziele_und_Plattformen)  
-[Features und Zyklen](Features_und_Zyklen)  
+[Ziele und Plattformen](Ziele-und-Plattformen)  
+[Features und Zyklen](Features-und-Zyklen)  
 [Architektur](Architektur)  
-[Screens und Klickwege](Screens_und_Klickwege)  
-[Technologien und Infrastruktur](Technologien_und_Infrastruktur)  
+[Screens und Klickwege](Screens-und-Klickwege)  
+[Technologien und Infrastruktur](Technologien-und-Infrastruktur)  
 
 ## 3. Design
-[Design Grundlagen](Design_Grundlagen)  
-[Wichtige Elemente](Wichtige_Elemente)  
+[Design Grundlagen](Design-Grundlagen)  
+[Wichtige Elemente](Wichtige-Elemente)  
 
 ### 3.1 Erster Zyklus
 
