@@ -4,3 +4,33 @@ Die Features wurden [auf diesem Board](/astrutz/DartsDrill/projects/2) in "Must 
 
 ## Zyklen
 Alle Features, die als "Ideen" auf dem obigen Board gelistet sind, werden in den Zyklen nicht berücksichtigt, finden aber ggf. Einzug in eine spätere Version.
+
+### Erster Zyklus: Grundlagen
+- Hauptmenü
+- 2 Trainingsspiele (Testweise)
+- Trainingsmodus
+- Liste der Trainingsspiele/manuelles Ausführen
+
+### Zweiter Zyklus: Spiele und Pläne
+- weitere Trainingsspiele
+- Übersicht nach Trainingsende
+- Trainingsplan erstellen/durchführen
+
+### Dritter Zyklus: Plattformen und Statistiken
+- Adaptive Design
+- Regeln anpassen
+- Statistiken
+
+### Vierter Zyklus: Weitere Screens
+- Startscreen/Tutorial
+- Einstellungsseite (Notifications)
+- About/Donate
+
+### Fünfter Zyklus: Multiplattform und Mehrsprachigkeit
+- Trainingsplan Empfehlungen und voreingestellte
+- Usermanagement und Datensynchronisation
+- Ausgelagerte Strings/Zweisprachigkeit
+
+### Sechster Zyklus: Theming und Datenimport
+- Light Mode/Dark Mode
+- Import von Statistiken
