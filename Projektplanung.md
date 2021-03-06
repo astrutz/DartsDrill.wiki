@@ -10,8 +10,8 @@ Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP ge
 - [X] [Readme anlegen](/astrutz/DartsDrill/issues/5)
 
 ## 2. Konzeption
-- [ ] [Ziele und Plattformen festlegen](/astrutz/DartsDrill/issues/6)
-- [ ] [Zyklen und Features festlegen](/astrutz/DartsDrill/issues/7)
+- [X] [Ziele und Plattformen festlegen](/astrutz/DartsDrill/issues/6)
+- [X] [Zyklen und Features festlegen](/astrutz/DartsDrill/issues/7)
 - [ ] [Technische Architektur festlegen](/astrutz/DartsDrill/issues/8)
 - [ ] [Architekturskizze anlegen](/astrutz/DartsDrill/issues/8)
 - [ ] [Screens und Klickwege festlegen](/astrutz/DartsDrill/issues/9)
