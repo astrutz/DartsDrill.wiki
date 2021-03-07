@@ -11,6 +11,7 @@ Die Sprache des Servers ist Node.js, wahrscheinlich auf einem Lightsail-Server o
 ## Infrastruktur
 
 ### Branch-Struktur
+Solange das Projekt allein entwickelt wird, ist der [vollständige Gitflow](https://www.gitflow.com/) zu umfangreich. Daher wird er vereinfacht, sodass der Master-Branch den aktuellen Abschluss eines Meilensteins (stable) beinhaltet und der Dev-Branch als Standard-Branch für die Entwicklung gilt. Wenn nötig wird noch ein Hotfix-Branch hinzugenommen, der dann nachträglich in den dev und den master gemerged wird. Ein Merge wird nur per PR erlaubt.
 
 ### Continous Build
 
