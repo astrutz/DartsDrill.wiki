@@ -30,31 +30,33 @@ Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP ge
 - [ ] [Farbschema und Schriftart festlegen](/astrutz/DartsDrill/issues/14)
 - [ ] [App-Icon designen](/astrutz/DartsDrill/issues/15)
 - [ ] [Hauptmenü designen](/astrutz/DartsDrill/issues/16)
+- [ ] [Trainingsmodus designen](/astrutz/DartsDrill/issues/22)
+- [ ] [Liste der Trainingsspiele](/astrutz/DartsDrill/issues/21)
 
 ### 3.2 Zweiter Zyklus: Spiele und Pläne
-- [ ] View xyz
-- [ ] View xyz
-- [ ] View xyz
+- [ ] [Übersicht nach Trainingsspiel](/astrutz/DartsDrill/issues/23)
+- [ ] [Liste der Trainingspläne](/astrutz/DartsDrill/issues/24)
+- [ ] [Trainingsplan erstellen](/astrutz/DartsDrill/issues/25)
+- [ ] [Screen zwischen Trainingsspielen](/astrutz/DartsDrill/issues/26)
+- [ ] [Übersicht nach Trainingsplan](/astrutz/DartsDrill/issues/29)
 
 ### 3.3 Dritter Zyklus: Plattformen und Statistiken
-- [ ] View xyz
-- [ ] View xyz
-- [ ] View xyz
+- [ ] [Adaptives Design](/astrutz/DartsDrill/issues/27)
+- [ ] [Regeln für Trainingsspiel](/astrutz/DartsDrill/issues/28)
+- [ ] [Statistiken](/astrutz/DartsDrill/issues/30)
 
 ### 3.4 Vierter Zyklus: Weitere Screens
-- [ ] View xyz
-- [ ] View xyz
-- [ ] View xyz
+- [ ] [Startscreen/Tutorial](/astrutz/DartsDrill/issues/31)
+- [ ] [Einstellungen](/astrutz/DartsDrill/issues/32)
+- [ ] [About/Donate](/astrutz/DartsDrill/issues/33)
 
 ### 3.5 Fünfter Zyklus: Multiplattform und Mehrsprachigkeit
-- [ ] View xyz
-- [ ] View xyz
-- [ ] View xyz
+- [ ] [Voreinstellungen/Empfehlungen Trainingsplan](/astrutz/DartsDrill/issues/34)
+- [ ] [Cloud-Funktionen](/astrutz/DartsDrill/issues/35)
 
 ### 3.6 Sechster Zyklus: Theming und Datenimport
-- [ ] View xyz
-- [ ] View xyz
-- [ ] View xyz
+- [ ] [Dark-Mode](/astrutz/DartsDrill/issues/36)
+- [ ] [Datenimport](/astrutz/DartsDrill/issues/37)
 
 ## 4. Implementation
 ### 4.1 Erster Zyklus: Grundlagen
