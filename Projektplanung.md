@@ -18,9 +18,9 @@ Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP ge
 - [X] [Skizze der Screens und Klickwege anlegen](/astrutz/DartsDrill/issues/9)
 - [X] [Technologien festlegen](/astrutz/DartsDrill/issues/10)
 - [X] [Infrastruktur (Deployments, Branches etc.) festlegen](/astrutz/DartsDrill/issues/10)
-- [ ] [Issues anlegen, sortieren und auf Board legen](/astrutz/DartsDrill/issues/11)
-- [ ] [Projektplan vervollständigen](/astrutz/DartsDrill/issues/12)
-- [ ] [Wikistruktur vervollständigen](/astrutz/DartsDrill/issues/12)
+- [X] [Issues anlegen, sortieren und auf Board legen](/astrutz/DartsDrill/issues/11)
+- [X] [Projektplan vervollständigen](/astrutz/DartsDrill/issues/12)
+- [X] [Wikistruktur vervollständigen](/astrutz/DartsDrill/issues/12)
 
 
 ## 3. Design
@@ -70,34 +70,37 @@ Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP ge
 - [ ] [Rollout Zyklus 1](/astrutz/DartsDrill/issues/43)
 
 ### 4.2 Zweiter Zyklus: Spiele und Pläne
-- [ ] Feature xyz
-- [ ] Feature xyz
-- [ ] Feature xyz
-- [ ] [Rollout Zyklus 2](/astrutz/DartsDrill/issues/43)
+- [ ] [Weitere Trainingsspiele](/astrutz/DartsDrill/issues/44)
+- [ ] [Übersicht nach Trainingsspiel](/astrutz/DartsDrill/issues/46)
+- [ ] [Liste der Trainingspläne](/astrutz/DartsDrill/issues/45)
+- [ ] [Trainingsplan erstellen](/astrutz/DartsDrill/issues/48)
+- [ ] [Screen zwischen Trainingsspielen](/astrutz/DartsDrill/issues/49)
+- [ ] [Übersicht nach Trainingsplan](/astrutz/DartsDrill/issues/47)
+- [ ] [Rollout Zyklus 2](/astrutz/DartsDrill/issues/50)
 
 ### 4.3 Dritter Zyklus: Plattformen und Statistiken
-- [ ] View xyz
-- [ ] View xyz
-- [ ] View xyz
-- [ ] [Rollout Zyklus 3](/astrutz/DartsDrill/issues/43)
+- [ ] [Adaptives Design](/astrutz/DartsDrill/issues/51)
+- [ ] [Regeln für Trainingsspiel](/astrutz/DartsDrill/issues/52)
+- [ ] [Statistiken](/astrutz/DartsDrill/issues/53)
+- [ ] [Rollout Zyklus 3](/astrutz/DartsDrill/issues/54)
 
 ### 4.4 Vierter Zyklus: Weitere Screens
-- [ ] View xyz
-- [ ] View xyz
-- [ ] View xyz
-- [ ] [Rollout Zyklus 4](/astrutz/DartsDrill/issues/43)
+- [ ] [Startscreen/Tutorial](/astrutz/DartsDrill/issues/55)
+- [ ] [Einstellungen](/astrutz/DartsDrill/issues/56)
+- [ ] [About/Donate](/astrutz/DartsDrill/issues/57)
+- [ ] [Rollout Zyklus 4](/astrutz/DartsDrill/issues/58)
 
 ### 4.5 Fünfter Zyklus: Multiplattform und Mehrsprachigkeit
-- [ ] View xyz
-- [ ] View xyz
-- [ ] View xyz
-- [ ] [Rollout Zyklus 5](/astrutz/DartsDrill/issues/43)
+- [ ] [Voreinstellungen/Empfehlungen Trainingsplan](/astrutz/DartsDrill/issues/59)
+- [ ] [Konzept Cloud-Funktionen](/astrutz/DartsDrill/issues/60)
+- [ ] [Zweisprachigkeit](/astrutz/DartsDrill/issues/61)
+- [ ] [Rollout Zyklus 5](/astrutz/DartsDrill/issues/62)
 
 ### 4.6 Sechster Zyklus: Theming und Datenimport
-- [ ] View xyz
-- [ ] View xyz
-- [ ] View xyz
-- [ ] [Rollout Zyklus 6](/astrutz/DartsDrill/issues/43)
+- [ ] [Dark-Mode](/astrutz/DartsDrill/issues/63)
+- [ ] [Screen Datenimport](/astrutz/DartsDrill/issues/64)
+- [ ] [Datenimport](/astrutz/DartsDrill/issues/65)
+- [ ] [Rollout Zyklus 6](/astrutz/DartsDrill/issues/66)
 
 ## 5. Veröffentlichung
 - [ ] [Veröffentlichungskanäle festlegen](/astrutz/DartsDrill/issues/19)
