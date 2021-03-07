@@ -9,10 +9,10 @@
 [Technologien und Infrastruktur](Technologien-und-Infrastruktur)  
 
 ## 3. Design
-[Design Grundlagen](Design-Grundlagen)  
-[Wichtige Elemente](Wichtige-Elemente)  
 
 ### 3.1 Erster Zyklus
+[Design Grundlagen](Design-Grundlagen)  
+[Wichtige Elemente](Wichtige-Elemente)  
 
 ### 3.2 Zweiter Zyklus
 
