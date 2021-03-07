@@ -29,8 +29,8 @@ Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP ge
 - [ ] [Grundset an Elementen sichten und sammeln](/astrutz/DartsDrill/issues/14)
 - [ ] [Farbschema und Schriftart festlegen](/astrutz/DartsDrill/issues/14)
 - [ ] [App-Icon designen](/astrutz/DartsDrill/issues/15)
-- [ ] [Hauptmenü designen](/astrutz/DartsDrill/issues/16)
-- [ ] [Trainingsmodus designen](/astrutz/DartsDrill/issues/22)
+- [ ] [Hauptmenü](/astrutz/DartsDrill/issues/16)
+- [ ] [Trainingsmodus](/astrutz/DartsDrill/issues/22)
 - [ ] [Liste der Trainingsspiele](/astrutz/DartsDrill/issues/21)
 
 ### 3.2 Zweiter Zyklus: Spiele und Pläne
@@ -62,37 +62,42 @@ Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP ge
 ### 4.1 Erster Zyklus: Grundlagen
 - [ ] [Projektstruktur aufsetzen](/astrutz/DartsDrill/issues/17)
 - [ ] [Deployment aufsetzen](/astrutz/DartsDrill/issues/18)
-- [ ] Feature xyz
-- [ ] Feature xyz
-- [ ] [Changelog und Versionsnummer festlegen]()
-- [ ] [Deployte Anwendung in Readme/Wiki/Liberapay verlinken]()
+- [ ] [Datenstrukturen modellieren](/astrutz/DartsDrill/issues/38)
+- [ ] [Hauptmenü](/astrutz/DartsDrill/issues/39)
+- [ ] [2 Trainingsspiele](/astrutz/DartsDrill/issues/40)
+- [ ] [Trainingsmodus](/astrutz/DartsDrill/issues/41)
+- [ ] [Liste der Trainingsspiele](/astrutz/DartsDrill/issues/42)
+- [ ] [Rollout Zyklus 1](/astrutz/DartsDrill/issues/43)
 
 ### 4.2 Zweiter Zyklus: Spiele und Pläne
 - [ ] Feature xyz
 - [ ] Feature xyz
 - [ ] Feature xyz
-- [ ] [Changelog und Versionsnummer festlegen]()
-- [ ] [Deployte Anwendung in Readme/Wiki/Liberapay verlinken]()
+- [ ] [Rollout Zyklus 2](/astrutz/DartsDrill/issues/43)
 
 ### 4.3 Dritter Zyklus: Plattformen und Statistiken
 - [ ] View xyz
 - [ ] View xyz
 - [ ] View xyz
+- [ ] [Rollout Zyklus 3](/astrutz/DartsDrill/issues/43)
 
 ### 4.4 Vierter Zyklus: Weitere Screens
 - [ ] View xyz
 - [ ] View xyz
 - [ ] View xyz
+- [ ] [Rollout Zyklus 4](/astrutz/DartsDrill/issues/43)
 
 ### 4.5 Fünfter Zyklus: Multiplattform und Mehrsprachigkeit
 - [ ] View xyz
 - [ ] View xyz
 - [ ] View xyz
+- [ ] [Rollout Zyklus 5](/astrutz/DartsDrill/issues/43)
 
 ### 4.6 Sechster Zyklus: Theming und Datenimport
 - [ ] View xyz
 - [ ] View xyz
 - [ ] View xyz
+- [ ] [Rollout Zyklus 6](/astrutz/DartsDrill/issues/43)
 
 ## 5. Veröffentlichung
 - [ ] [Veröffentlichungskanäle festlegen](/astrutz/DartsDrill/issues/19)
