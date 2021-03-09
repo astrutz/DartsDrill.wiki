@@ -6,4 +6,78 @@ Material Design fordert eine Primary Color, aus der sich eine helle und eine dun
 
 ![Farbschema](https://github.com/astrutz/DartsDrill/blob/master/docs/Farbschema.PNG)
 
-## Schriftware
+## Schriftart
+Von der Standardschriftart Roboto wird abgewichen. Stattdessen wird [Rubik](https://fonts.google.com/specimen/Rubik?preview.text_type=custom#standard-styles) verwendet, vor allem da die H6 schlanker aussieht. 
+
+![Schriftarten groß](https://github.com/astrutz/DartsDrill/blob/master/docs/Schriftarten_gro%C3%9F.PNG)
+
+![Schriftarten klein](https://github.com/astrutz/DartsDrill/blob/master/docs/Schriftarten_klein.PNG)
+
+Durch den Material Type Sclae Generator ergeben sich folgende Werte für Flutter:
+```dart
+TextTheme(
+  headline1: GoogleFonts.rubik(
+    fontSize: 98,
+    fontWeight: FontWeight.w300,
+    letterSpacing: -1.5
+  ),
+  headline2: GoogleFonts.rubik(
+    fontSize: 61,
+    fontWeight: FontWeight.w300,
+    letterSpacing: -0.5
+  ),
+  headline3: GoogleFonts.rubik(
+    fontSize: 49,
+    fontWeight: FontWeight.w400
+  ),
+  headline4: GoogleFonts.rubik(
+    fontSize: 35,
+    fontWeight: FontWeight.w400,
+    letterSpacing: 0.25
+  ),
+  headline5: GoogleFonts.rubik(
+    fontSize: 24,
+    fontWeight: FontWeight.w400
+  ),
+  headline6: GoogleFonts.rubik(
+    fontSize: 20,
+    fontWeight: FontWeight.w500,
+    letterSpacing: 0.15
+  ),
+  subtitle1: GoogleFonts.rubik(
+    fontSize: 16,
+    fontWeight: FontWeight.w400,
+    letterSpacing: 0.15
+  ),
+  subtitle2: GoogleFonts.rubik(
+    fontSize: 14,
+    fontWeight: FontWeight.w500,
+    letterSpacing: 0.1
+  ),
+  bodyText1: GoogleFonts.rubik(
+    fontSize: 16,
+    fontWeight: FontWeight.w400,
+    letterSpacing: 0.5
+  ),
+  bodyText2: GoogleFonts.rubik(
+    fontSize: 14,
+    fontWeight: FontWeight.w400,
+    letterSpacing: 0.25
+  ),
+  button: GoogleFonts.rubik(
+    fontSize: 14,
+    fontWeight: FontWeight.w500,
+    letterSpacing: 1.25
+  ),
+  caption: GoogleFonts.rubik(
+    fontSize: 12,
+    fontWeight: FontWeight.w400,
+    letterSpacing: 0.4
+  ),
+  overline: GoogleFonts.rubik(
+    fontSize: 10,
+    fontWeight: FontWeight.w400,
+    letterSpacing: 1.5
+  ),
+)
+```
