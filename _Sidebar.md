@@ -12,7 +12,6 @@
 
 ### 3.1 Erster Zyklus
 [Design Grundlagen](Design-Grundlagen)  
-[Wichtige Elemente](Wichtige-Elemente)  
 [App Icon](App-Icon)  
 [Hauptmenü](Hauptmenü)  
 [Trainingsmodus](Trainingsmodus)  
