@@ -4,16 +4,16 @@ Als Grundlage dient [Material Design](https://material.io/design) von Google. Ab
 ## Farben
 Material Design fordert eine Primary Color, aus der sich eine helle und eine dunkle Abstufung ergeben. Die Primarycolor ist `#2e7d32`, die helle Abstufung ist `#60ad5e` und die dunkle Abstufung ist `#005005`. Die Abstufungen werden vom [Material Color Tool](https://material.io/resources/color/#!/?view.left=0&view.right=0&primary.color=2E7D32) selbst generiert. Auf eine Secondary Color wird vorerst verzichtet, da sie optional ist und bisher nicht notwendig ist.
 
-![Farbschema](https://github.com/astrutz/DartsDrill/blob/master/docs/Farbschema.PNG)
+![Farbschema](https://github.com/astrutz/DartsDrill/blob/master/docs/design/Farbschema.PNG)
 
 ## Schriftart
 Von der Standardschriftart Roboto wird abgewichen. Stattdessen wird [Rubik](https://fonts.google.com/specimen/Rubik?preview.text_type=custom#standard-styles) verwendet, vor allem da die H6 schlanker aussieht. 
 
-![Schriftarten groß](https://github.com/astrutz/DartsDrill/blob/master/docs/Schriftarten_gro%C3%9F.PNG)
+![Schriftarten groß](https://github.com/astrutz/DartsDrill/blob/master/docs/design/Schriftarten_gro%C3%9F.PNG)
 
 ![Schriftarten klein](https://github.com/astrutz/DartsDrill/blob/master/docs/Schriftarten_klein.PNG)
 
-Durch den Material Type Sclae Generator ergeben sich folgende Werte für Flutter:
+Durch den Material Type Scale Generator ergeben sich folgende Werte für Flutter:
 ```dart
 TextTheme(
   headline1: GoogleFonts.rubik(
