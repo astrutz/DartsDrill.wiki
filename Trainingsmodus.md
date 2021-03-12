@@ -3,6 +3,8 @@ Grundlegend wird der Trainingsmodus in drei, bzw. vier Bereiche aufgeteilt. Am o
 
 ![Struktur des Trainingsmodus](https://github.com/astrutz/DartsDrill/blob/master/docs/design/Trainingsmodus%20(Struktur).png)
 
-## Screenshot
+## Screenshots von zwei Beispielen
 
-## Alternativen
+![Around the World](https://github.com/astrutz/DartsDrill/blob/master/docs/design/Round%20the%20World.png)
+
+![Survive 61](https://github.com/astrutz/DartsDrill/blob/master/docs/design/Survive%2061.png)
