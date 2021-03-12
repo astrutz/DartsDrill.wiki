@@ -1,0 +1,8 @@
+## Grundidee
+Grundlegend wird der Trainingsmodus in drei, bzw. vier Bereiche aufgeteilt. Am oberen Rand bleibt die Appbar präsent mit Buttons, um das Training abzubrechen oder Hilfe zu holen. Ggf. wird der Button zum "Zurückgehen" auch in die Appbar integriert. Einen ähnlich schmalen (oder noch schmaleren Bereich) bildet die untere Leiste, in der Statistiken zum aktuellen Spiel angezeigt werden (Doppelquote bei Around the World, Anzahl der Finishes bei 61 etc...). Diese Leiste soll per Einstellungen aktiviert oder deaktiviert werden. Der Hauptbereich wird aufgeteilt in den Aufgabenbereich und den Ergebnisbereich. Der Aufgabenbereich teilt dem Nutzer mit was er werfen muss, der Ergebnisbereich bietet ihm die Möglichkeit das Ergebnis einzutragen.
+
+todo: Bild der Bereiche
+
+## Screenshot
+
+## Alternativen
