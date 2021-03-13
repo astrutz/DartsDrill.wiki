@@ -17,8 +17,8 @@ Solange das Projekt allein entwickelt wird, ist der [vollständige Gitflow](http
 Flutter bietet eine eigene mitgelieferte Test-Suite, die sich in CI/CD-Tools einbinden lässt. Ein Test-Driven-Development ist noch nicht sicher, daher wird in der ersten (und kritischen) Phase TDD ausprobiert und dann eine Entscheidung getroffen, ob es dauerhaft Teil des Projektes wird oder keinen Einzug findet.
 
 ### Continous Build
-Als CI-Tool wird Github Actions verwendet, zusammen mit dem Dart-Build-Workflow. Dieser enthält ein `dart analyze`, `dart test`
- und `flutter build`. Der Build wird bei jedem Push auf dev (für Web, Android und Windows) und master (für Web, Android, iOS, Mac, Linux und Windows), sowie jedem PR von dev auf master ausgeführt.
+Als CI-Tool wird Github Actions verwendet, zusammen mit dem Dart-Build-Workflow. Dieser enthält ein `flutter analyze`, `flutter test`
+ und `flutter build`. Der Build wird bei jedem Push auf dev (für Web) und master (für Web, Android, iOS, Mac, Linux und Windows), sowie jedem PR von dev auf master ausgeführt.
 
 ### Continous Deployment
 Die Webversion wird via Github Pages mit dem [Github Pages-Plugin](https://github.com/marketplace/actions/gh-pages-deploy) deployed. Das Deployment wird bei jedem Push auf master und jedem PR in master ausgeführt. Der Server wird in einem späteren Verlauf genauer konzipiert und dann auf einen Cloud-Service deployed.
