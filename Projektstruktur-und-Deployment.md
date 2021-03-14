@@ -24,6 +24,11 @@ Die grundsätzliche Projektstruktur sieht wie folgt aus:
 │   ├───Runner.xcodeproj
 │   └───Runner.xcworkspace
 ├───lib
+│   ├───components
+│   ├───models
+│   ├───screens
+│   ├───services
+│   └───themes
 ├───test
 └───web
     └───icons
