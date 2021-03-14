@@ -2,31 +2,31 @@
 
 Die grundsätzliche Projektstruktur sieht wie folgt aus:
 
-```
-|---.github
-|   ----workflows
-|---android
-|   ----app
-|   -   ----src
-|   -       ----debug
-|   -       ----main
-|   -       -   ----java
-|   -       -   ----kotlin
-|   -       -   ----res
-|   -       ----profile
-|   ----gradle
-|       ----wrapper
-|---docs
-|   ----design
-|---ios
-|   ----Flutter
-|   ----Runner
-|   ----Runner.xcodeproj
-|   ----Runner.xcworkspace
-|---lib
-|---test
-|---web
-    ----icons
+```bash
+├───.github
+│   └───workflows
+├───android
+│   ├───app
+│   │   └───src
+│   │       ├───debug
+│   │       ├───main
+│   │       │   ├───java
+│   │       │   ├───kotlin
+│   │       │   └───res
+│   │       └───profile
+│   └───gradle
+│       └───wrapper
+├───docs
+│   └───design
+├───ios
+│   ├───Flutter
+│   ├───Runner
+│   ├───Runner.xcodeproj
+│   └───Runner.xcworkspace
+├───lib
+├───test
+└───web
+    └───icons
 ```
 
 Von Flutter als Quellen genutzt werden `lib/` und `test/` für Sourcecode und Tests. Die Ordnerstruktur innerhalb von `lib/` wird nach [diesem Prinzip](https://github.com/ConProgramming/flutter-example/tree/master/lib) aufgebaut und strukturiert.
