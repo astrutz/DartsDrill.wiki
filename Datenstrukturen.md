@@ -1,0 +1,3 @@
+Statt ein vollständiges UML-Diagramm zu entwerfen wurde nur eine grobe Skizze angelegt. Es fehlen die entsprechenden Funktionen und Variablen, die sich erst in der Entwicklung ergeben werden. Ein genaueres Diagramm wird im späteren Verlauf selbst erstellt oder [mit diesem Plugin](https://itnext.io/uml-coolness-in-flutter-6bb14217b5f2) generiert.
+
+![Datenstrukturen (grob)](https://github.com/astrutz/DartsDrill/blob/master/docs/Datenstruktur%20(grob).png)
