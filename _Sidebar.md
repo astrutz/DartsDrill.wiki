@@ -50,10 +50,8 @@
 [Datenstrukturen](Datenstrukturen)
 
 ### 4.2 Zweiter Zyklus
-[Liste aller Trainingsspiele](Liste-aller-Trainingsspiele)
 
 ### 4.3 Dritter Zyklus
-[Statistiken](Statistiken)   
 [Adaptives Design](Adaptives-Design)
 
 ### 4.4 Vierter Zyklus
