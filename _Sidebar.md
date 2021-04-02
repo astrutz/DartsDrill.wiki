@@ -47,7 +47,7 @@
 
 ### 4.1 Erster Zyklus
 [Projektstruktur und Deployment](Projektstruktur-und-Deployment)    
-[Datenstrukturen](Datenstrukturen)
+[Datenstrukturen](Datenstrukturen)  
 [Spielmodus](Spielmodus)  
 
 ### 4.2 Zweiter Zyklus
