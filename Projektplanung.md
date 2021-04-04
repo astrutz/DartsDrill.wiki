@@ -25,20 +25,20 @@ Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP ge
 
 ## 3. Design
 ### 3.1 Erster Zyklus: Grundlagen
-- [ ] [Designtool aufsetzen](/astrutz/DartsDrill/issues/13)
-- [ ] [Grundset an Elementen sichten und sammeln](/astrutz/DartsDrill/issues/14)
-- [ ] [Farbschema und Schriftart festlegen](/astrutz/DartsDrill/issues/14)
-- [ ] [App-Icon designen](/astrutz/DartsDrill/issues/15)
-- [ ] [Hauptmenü](/astrutz/DartsDrill/issues/16)
-- [ ] [Trainingsmodus](/astrutz/DartsDrill/issues/22)
-- [ ] [Liste der Trainingsspiele](/astrutz/DartsDrill/issues/21)
+- [X] [Designtool aufsetzen](/astrutz/DartsDrill/issues/13)
+- [X] [Grundset an Elementen sichten und sammeln](/astrutz/DartsDrill/issues/14)
+- [X] [Farbschema und Schriftart festlegen](/astrutz/DartsDrill/issues/14)
+- [X] [App-Icon designen](/astrutz/DartsDrill/issues/15)
+- [X] [Hauptmenü](/astrutz/DartsDrill/issues/16)
+- [X] [Trainingsmodus](/astrutz/DartsDrill/issues/22)
+- [X] [Liste der Trainingsspiele](/astrutz/DartsDrill/issues/21)
 
 ### 3.2 Zweiter Zyklus: Spiele und Pläne
-- [ ] [Übersicht nach Trainingsspiel](/astrutz/DartsDrill/issues/23)
-- [ ] [Liste der Trainingspläne](/astrutz/DartsDrill/issues/24)
-- [ ] [Trainingsplan erstellen](/astrutz/DartsDrill/issues/25)
-- [ ] [Screen zwischen Trainingsspielen](/astrutz/DartsDrill/issues/26)
-- [ ] [Übersicht nach Trainingsplan](/astrutz/DartsDrill/issues/29)
+- [X] [Übersicht nach Trainingsspiel](/astrutz/DartsDrill/issues/23)
+- [X] [Liste der Trainingspläne](/astrutz/DartsDrill/issues/24)
+- [X] [Trainingsplan erstellen](/astrutz/DartsDrill/issues/25)
+- [X] [Screen zwischen Trainingsspielen](/astrutz/DartsDrill/issues/26)
+- [X] [Übersicht nach Trainingsplan](/astrutz/DartsDrill/issues/29)
 
 ### 3.3 Dritter Zyklus: Plattformen und Statistiken
 - [ ] [Adaptives Design](/astrutz/DartsDrill/issues/27)
@@ -60,14 +60,14 @@ Konzeption erfolgt nach Wasserfall, danach werden mehrere Schleifen á la MVP ge
 
 ## 4. Implementation
 ### 4.1 Erster Zyklus: Grundlagen
-- [ ] [Projektstruktur aufsetzen](/astrutz/DartsDrill/issues/17)
-- [ ] [Deployment aufsetzen](/astrutz/DartsDrill/issues/18)
-- [ ] [Datenstrukturen modellieren](/astrutz/DartsDrill/issues/38)
-- [ ] [Hauptmenü](/astrutz/DartsDrill/issues/39)
-- [ ] [2 Trainingsspiele](/astrutz/DartsDrill/issues/40)
-- [ ] [Trainingsmodus](/astrutz/DartsDrill/issues/41)
-- [ ] [Liste der Trainingsspiele](/astrutz/DartsDrill/issues/42)
-- [ ] [Rollout Zyklus 1](/astrutz/DartsDrill/issues/43)
+- [X] [Projektstruktur aufsetzen](/astrutz/DartsDrill/issues/17)
+- [X] [Deployment aufsetzen](/astrutz/DartsDrill/issues/18)
+- [X] [Datenstrukturen modellieren](/astrutz/DartsDrill/issues/38)
+- [X] [Hauptmenü](/astrutz/DartsDrill/issues/39)
+- [X] [2 Trainingsspiele](/astrutz/DartsDrill/issues/40)
+- [X] [Trainingsmodus](/astrutz/DartsDrill/issues/41)
+- [X] [Liste der Trainingsspiele](/astrutz/DartsDrill/issues/42)
+- [X] [Rollout Zyklus 1](/astrutz/DartsDrill/issues/43)
 
 ### 4.2 Zweiter Zyklus: Spiele und Pläne
 - [ ] [Weitere Trainingsspiele](/astrutz/DartsDrill/issues/44)
