@@ -51,6 +51,7 @@
 [Spiel und Spielmodus](Spiel-und-Spielmodus)  
 
 ### 4.2 Zweiter Zyklus
+[Trainingsspiele](Trainingsspiele) 
 
 ### 4.3 Dritter Zyklus
 [Adaptives Design](Adaptives-Design)
